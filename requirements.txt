@@ -1,0 +1,6 @@
+mne
+numpy
+scipy
+pandas
+openpyxl
+python-dotenv
